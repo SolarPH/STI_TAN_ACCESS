@@ -1,0 +1,15 @@
+img.shop {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border: 3px inset #60a5fa;
+    border-radius: 50%;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    border: 3px inset #60a5fa;
+    border-radius: 20px;
+}

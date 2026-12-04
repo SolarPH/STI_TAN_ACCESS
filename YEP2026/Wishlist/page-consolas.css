@@ -1,3 +1,26 @@
 body {
     font-family: Consolas, monospace;
+	background-color: #17191f;
+	color: #e5e7eb;
+}
+
+a {
+	color: #60a5fa;
+}
+
+h1,h2,h3,h4,h5,h6 {
+	text-align: center;
+}
+
+.nomargin_bottom {
+	margin-bottom: 0px;
+}
+
+.nomargin_vertical {
+	margin-top: 0px;
+	margin-bottom: 0px;
+}
+
+.nomargin_top {
+	margin-top: 0px;
 }
